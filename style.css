@@ -1,0 +1,17 @@
+p{
+color: indigo;
+font-size: x-large;
+font-family: 'Times New Roman', Times, serif;
+}
+body{
+background-color: lightgoldenrodyellow;
+background-image:url(sea.jpg);
+
+}
+body {
+
+    max-width: 800px;
+    margin: auto;
+
+    
+}
